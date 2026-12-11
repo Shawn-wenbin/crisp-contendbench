@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contendbench"
+version = "1.0.0"
+description = "Real-device traces and reference harness for timeout-risk estimation and deadline-aware model/processor selection under CPU contention"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT (code); CC BY 4.0 (traces/, results.json)" }
+authors = [{ name = "Wenbin Shang", email = "shang.wenbin@ieee.org" }, { name = "Tingjie Chen" }]
+keywords = ["on-device inference", "tail latency", "deadline-aware scheduling", "benchmark", "edge AI", "conformal calibration"]
+dependencies = ["numpy>=1.24", "pandas>=1.5"]
+
+[project.optional-dependencies]
+dev = ["scikit-learn>=1.2"]                                                    # cross-check of the AUC in `check`
+testbed = ["onnxruntime>=1.17", "onnx>=1.15", "torch>=2.2", "matplotlib>=3.7"] # live testbed and model training
+
+[project.scripts]
+contendbench = "contendbench:main"
+
+[tool.setuptools]
+py-modules = ["contendbench"]

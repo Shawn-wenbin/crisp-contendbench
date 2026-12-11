@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 980 400' width='980' height='400' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>
+<defs><marker id='ah' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs>
+<rect x='0' y='0' width='980' height='400' rx='16' fill='#ffffff'/>
+<rect x='20' y='30' width='190' height='92' rx='12' fill='#FFF4E5' stroke='#E8A33D' stroke-width='1.6'/>
+<text x='115.0' y='58' text-anchor='middle' font-size='15' font-weight='700' fill='#1f2328'>Intent request</text>
+<text x='115.0' y='84' text-anchor='middle' font-size='12.5' fill='#57606a'>next-app prediction</text>
+<text x='115.0' y='104' text-anchor='middle' font-size='12.5' fill='#57606a'>relative deadline D</text>
+<rect x='20' y='148' width='190' height='112' rx='12' fill='#E8F1FB' stroke='#4A90D9' stroke-width='1.6'/>
+<text x='115.0' y='176' text-anchor='middle' font-size='15' font-weight='700' fill='#1f2328'>Scheduler telemetry</text>
+<text x='115.0' y='202' text-anchor='middle' font-size='12.5' fill='#57606a'>run-queue length</text>
+<text x='115.0' y='222' text-anchor='middle' font-size='12.5' fill='#57606a'>PSI stall share (100 ms)</text>
+<text x='115.0' y='242' text-anchor='middle' font-size='12.5' fill='#57606a'>persistence bit</text>
+<rect x='240' y='30' width='262' height='230' rx='12' fill='#FDECEC' stroke='#D9534F' stroke-width='1.6'/>
+<text x='371.0' y='58' text-anchor='middle' font-size='15' font-weight='700' fill='#1f2328'>Timeout-risk estimator</text>
+<text x='371.0' y='76' text-anchor='middle' font-size='12.3' fill='#1f2328' font-style="italic">r̂<tspan dy='4' font-size='9'>m,c</tspan><tspan dy='-4'></tspan> = P[ z &gt; log((D−w−δ)/τ<tspan dy='4' font-size='9'>m</tspan><tspan dy='-4'></tspan>) − b<tspan dy='4' font-size='9'>c</tspan><tspan dy='-4'></tspan> ]</text>
+<text x='371.0' y='96' text-anchor='middle' font-size='12.3' fill='#1f2328'></text>
+<text x='371.0' y='116' text-anchor='middle' font-size='12.3' fill='#57606a'>model-normalised log-slowdown z</text>
+<text x='371.0' y='136' text-anchor='middle' font-size='12.3' fill='#57606a'>tail tables per (config, version,</text>
+<text x='371.0' y='156' text-anchor='middle' font-size='12.3' fill='#57606a'>contention state), with back-off</text>
+<text x='371.0' y='176' text-anchor='middle' font-size='12.3' fill='#57606a'>online conformal shift b<tspan dy='4' font-size='9'>c</tspan><tspan dy='-4'></tspan></text>
+<rect x='532' y='30' width='222' height='230' rx='12' fill='#E9F7EF' stroke='#3BA55C' stroke-width='1.6'/>
+<text x='643.0' y='58' text-anchor='middle' font-size='15' font-weight='700' fill='#1f2328'>Priced selector</text>
+<text x='643.0' y='76' text-anchor='middle' font-size='12.5' fill='#57606a'>argmax over (m, c) of</text>
+<text x='643.0' y='96' text-anchor='middle' font-size='12.5' fill='#1f2328' font-style="italic">a<tspan dy='4' font-size='9'>m</tspan><tspan dy='-4'></tspan>(1 − r̂) − μ·r̂ − λ·π<tspan dy='4' font-size='9'>c</tspan><tspan dy='-4'></tspan></text>
+<text x='643.0' y='116' text-anchor='middle' font-size='12.5' fill='#1f2328'></text>
+<text x='643.0' y='136' text-anchor='middle' font-size='12.5' fill='#57606a'>subject to r̂ ≤ r<tspan dy='4' font-size='9'>max</tspan><tspan dy='-4'></tspan></text>
+<text x='643.0' y='156' text-anchor='middle' font-size='12.5' fill='#57606a'>μ: price of a deadline miss</text>
+<text x='643.0' y='176' text-anchor='middle' font-size='12.5' fill='#57606a'>λ: price of a privileged token</text>
+<rect x='784' y='30' width='176' height='230' rx='12' fill='#F1EAFB' stroke='#8E6CC9' stroke-width='1.6'/>
+<text x='872.0' y='58' text-anchor='middle' font-size='15' font-weight='700' fill='#1f2328'>Execute</text>
+<text x='872.0' y='80' text-anchor='middle' font-size='12.5' fill='#1f2328'>model version m</text>
+<text x='872.0' y='99' text-anchor='middle' font-size='12.5' fill='#57606a'>Markov · GRU-S</text>
+<text x='872.0' y='118' text-anchor='middle' font-size='12.5' fill='#57606a'>TF-S-INT8 · ENS-3</text>
+<text x='872.0' y='137' text-anchor='middle' font-size='12.5' fill='#1f2328'></text>
+<text x='872.0' y='160' text-anchor='middle' font-size='12.5' fill='#1f2328'>configuration c</text>
+<text x='872.0' y='179' text-anchor='middle' font-size='12.5' fill='#57606a'>DEF · BOOST · RT</text>
+<text x='872.0' y='205' text-anchor='middle' font-size='12.5' fill='#57606a'>on a core shared with</text>
+<text x='872.0' y='224' text-anchor='middle' font-size='12.5' fill='#57606a'>UI + background jobs</text>
+<rect x='240' y='300' width='720' height='76' rx='12' fill='#FFF9E0' stroke='#D4B106' stroke-width='1.6'/>
+<text x='258' y='325' font-size='14' font-weight='700' fill='#1f2328'>Online adjustment after every request</text>
+<text x='258' y='350' font-size='12.5' fill='#1f2328'>b<tspan dy='4' font-size='9'>c</tspan><tspan dy='-4'></tspan>  ← quantile tracking of the latency tail (calibration)</text>
+<text x='258' y='369' font-size='12.5' fill='#1f2328'>μ ← multiplicative update that holds the miss rate at α*</text><text x='640' y='369' font-size='12.5' fill='#1f2328'>λ ← dual ascent on the token budget B</text>
+<rect x='20' y='300' width='190' height='76' rx='12' fill='#F6F8FA' stroke='#8C959F' stroke-width='1.6'/>
+<text x='115.0' y='328' text-anchor='middle' font-size='14' font-weight='700' fill='#1f2328'>ContendBench</text>
+<text x='115.0' y='346' text-anchor='middle' font-size='12.5' fill='#57606a'>69,128 timed requests</text>
+<text x='115.0' y='366' text-anchor='middle' font-size='12.5' fill='#57606a'>from this system</text>
+<line x1='210' y1='76' x2='238' y2='104' stroke='#57606a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='210' y1='204' x2='238' y2='186' stroke='#57606a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='502' y1='145' x2='530' y2='145' stroke='#57606a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='754' y1='145' x2='782' y2='145' stroke='#57606a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='872' y1='262' x2='872' y2='298' stroke='#57606a' stroke-width='1.8' marker-end='url(#ah)'/><text x='880' y='285' text-anchor='start' font-size='11.5' fill='#57606a'>z, miss, tokens</text>
+<line x1='371' y1='298' x2='371' y2='262' stroke='#57606a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='643' y1='298' x2='643' y2='262' stroke='#57606a' stroke-width='1.8' marker-end='url(#ah)'/>
+</svg>

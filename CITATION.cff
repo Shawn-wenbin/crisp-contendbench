@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use CRISP or the ContendBench traces, please cite them as below."
+title: "CRISP and ContendBench: Deadline-Aware Model and Processor Selection for On-Device Intent Prediction"
+type: software
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+keywords: [on-device inference, tail latency, deadline-aware scheduling, timeout risk, benchmark, conformal calibration]
+authors:
+  - family-names: Shang
+    given-names: Wenbin
+    affiliation: University of Glasgow
+    email: shang.wenbin@ieee.org
+  - family-names: Chen
+    given-names: Tingjie
+    affiliation: Intel
+preferred-citation:
+  type: article
+  title: "Deadline-Aware Model and Processor Selection for On-Device Intent Prediction"
+  authors:
+    - family-names: Shang
+      given-names: Wenbin
+      affiliation: University of Glasgow
+    - family-names: Chen
+      given-names: Tingjie
+      affiliation: Intel
+  year: 2026
+  notes: "Preprint (SSRN)"
